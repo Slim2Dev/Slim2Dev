@@ -1,23 +1,21 @@
-### Hi there, I'm Slim 👋
+## Hi there, I'm Slim 👋
 
 I'm a computer science student building foundational projects in **C++** (algorithms & data structures) and **Godot 4 / GDScript** (2D game development), focusing on clean code, hands-on problem solving, and consistent daily progress.
 
 ---
 
-### Study Break & Current Status (Dec 5 – Dec 12, 2026)
+### 🟢 Current Status: Back to Building (Dec 15, 2026)
 
-I'm taking an intentional **~7-day break from coding** starting **December 5, 2026** to focus on preparing for **two in-person written university exams**. Once exams are wrapped up, I'll pick up right where I left off below.
+University exams are wrapped up! After a quick recharge, I'm back to daily coding and picking up right where I left off.
 
-#### Where I Stopped
-- **[Game2D](https://github.com/Slim2Dev/2dgame) (Godot 4 / GDScript):** Completed the base layouts, environmental detailing, tree/rock obstacle collisions, enemy setups, area-based level transitions, and updated gameplay showcase.
-- **[Projects](https://github.com/Slim2Dev/Projects) (C++):** Finished the **Insertion Sort** implementation alongside a custom step-by-step visual presentation.
+#### 🎯 Active Focus
+* **[Game2D](YOUR_GAME2D_REPO_LINK)** *(Godot 4 / GDScript)*: Polishing core gameplay—making defeated slimes fade away and despawn properly, adding new enemy variants with distinct stats, refining audio cues, and expanding interactive items and level collisions.
+* **[Projects](YOUR_PROJECTS_REPO_LINK)** *(C++)*: Implementing the next sorting/searching algorithm alongside a custom step-by-step visual breakdown.
 
-#### Where I'll Resume Next
-1. **Game2D:** Polish core gameplay features:
-   - Make defeated slimes fade away and despawn properly instead of remaining on the map, and introduce new enemy variants with distinct stats.
-   - Adjust existing sound effects and add new audio cues.
-   - Expand level textures, collisions, and interactive items for the player.
-2. **Projects:** Move on to the next C++ algorithm implementation and step-by-step visual breakdown.
-3. **Game-Dev:**
-   - Build a **Tetris** clone from scratch without a tutorial (moving beyond tutorial-guided projects).
-   - Prototype a small game featuring simple **turn-based mechanics**.
+#### 🗺️ Up Next on the Roadmap
+* Build a **Tetris** clone from scratch in Godot without a tutorial to test independent architecture skills.
+* Prototype a small game featuring simple **turn-based mechanics**.
+
+#### ✅ Recently Completed
+* **Game2D:** Base layouts, environmental detailing, tree/rock obstacle collisions, initial enemy setups, area-based level transitions, and gameplay showcase.
+* **Projects (C++):** Insertion Sort implementation with a step-by-step visual presentation[cite: 1].
