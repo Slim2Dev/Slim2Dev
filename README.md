@@ -18,4 +18,4 @@ University exams are wrapped up! After a quick recharge, I'm back to daily codin
 
 #### ✅ Recently Completed
 * **Game2D:** Base layouts, environmental detailing, tree/rock obstacle collisions, initial enemy setups, area-based level transitions, and gameplay showcase.
-* **Projects (C++):** Insertion Sort implementation with a step-by-step visual presentation[cite: 1].
+* **Projects (C++):** Insertion Sort implementation with a step-by-step visual presentation.
