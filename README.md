@@ -13,7 +13,6 @@ University exams are wrapped up! After a quick recharge, I'm back to daily codin
 * **[Projects](YOUR_PROJECTS_REPO_LINK)** *(C++)*: Implementing the next sorting/searching algorithm alongside a custom step-by-step visual breakdown.
 
 #### 🗺️ Up Next on the Roadmap
-* Build a **Tetris** clone from scratch in Godot without a tutorial to test independent architecture skills.
 * Prototype a small game featuring simple **turn-based mechanics**.
 
 #### ✅ Recently Completed
