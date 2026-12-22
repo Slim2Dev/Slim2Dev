@@ -4,9 +4,7 @@ I'm a computer science student building foundational projects in **C++** (algori
 
 ---
 
-### 🟢 Current Status: Back to Building (Dec 15, 2026)
-
-University exams are wrapped up! After a quick recharge, I'm back to daily coding and picking up right where I left off.
+### 🎄 **Holiday Break:** Taking a few days off for Christmas. Planning to be back studying and developing around **December 26**.
 
 #### 🎯 Active Focus
 * **[Game2D](YOUR_GAME2D_REPO_LINK)** *(Godot 4 / GDScript)*: Polishing core gameplay—making defeated slimes fade away and despawn properly, adding new enemy variants with distinct stats, refining audio cues, and expanding interactive items and level collisions.
